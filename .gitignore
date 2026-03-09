@@ -1,0 +1,14 @@
+# API keys
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de salida (generados por el script)
+Consolidado_Familias.xlsx
+Resultado_Cruce.xlsx
+
+# Claude Code
+.claude/
